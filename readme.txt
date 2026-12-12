@@ -21,6 +21,8 @@ For guidance on the design of the code read file 'u3a Siteworks Core structure.o
 Please refer to the documentation on the [SiteWorks website](https://siteworks.u3a.org.uk/u3a-siteworks-training/)
 
 == Changelog ==
+* Bug 1200 Repeated events with fixed excerpts - excerpt copied when content not asked for.
+* Bug 1197 Lower case group categories out of order in filtered list
 * Bug 1184 part 2. Colour Picker disappears when clicked.
 * Bug 1190 Part 2. Increased date validation.
 = 2.2.2 =
