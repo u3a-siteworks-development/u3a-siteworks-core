@@ -2024,13 +2024,15 @@ class U3aEvent
             //   using a dummy object
             $dummy_post = (object)['post_type' => U3A_EVENT_CPT];
             $event_default_content = U3aEvent::add_default_content('', $dummy_post);
+            $copyContent = !empty($_POST['copyContent']);
+            $publishEvents = !empty($_POST['publishEvents']);
 
             $args = array(
                 'post_author' => $post->post_author,
-                'post_content' => ($_POST['copyContent']) ? $post->post_content : $event_default_content,
+                'post_content' => ($copyContent) ? $post->post_content : $event_default_content,
                 'post_title' => $title,
-                'post_excerpt' => $post->post_excerpt,
-                'post_status' => ($_POST['publishEvents']) ? 'publish' : 'draft',
+                'post_excerpt' => ($copyContent) ? $post->post_excerpt : '',
+                'post_status' => ($publishEvents) ? 'publish' : 'draft',
                 'post_type' => U3A_EVENT_CPT,
                 'post_password' => $post->post_password,
                 'meta_input' => $meta_data
