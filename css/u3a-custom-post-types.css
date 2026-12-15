@@ -19,6 +19,7 @@
     }
     &>.u3aeventlist-item {
     grid-column: 1 / 3;
+    /* A div of this class spans the width of the grid so functions as a separator between events in the list */
 	}
 }
 
@@ -40,6 +41,7 @@
     }
     &>.u3aeventlist-item {
     grid-column: 1 / 4;
+    /* A div of this class spans the width of the grid so functions as a separator between events in the list */
 	}    
 }
 

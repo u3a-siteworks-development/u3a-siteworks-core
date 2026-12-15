@@ -1468,6 +1468,11 @@ class U3aEvent
 
     /*
      * Returns HTML for this event in a format without images.
+     * 
+     * Note: The empty <div> of class u3aeventlist-item serves two purposes:
+     * - it provides an element that can be targetted in CSS as a separator between events
+     * - it provides a degree of backwards compatibility for custom CSS by retaining a
+     * classname that was used in earlier implementations as a container for an individual event
      *
      * @return string The HTML.
      */
@@ -1564,6 +1569,11 @@ class U3aEvent
 
     /*
      * Returns HTML for this event in a single line format.
+     * 
+     * Note: The empty <div> of class u3aeventlist-item serves two purposes:
+     * - it provides an element that can be targetted in CSS as a separator between events
+     * - it provides a degree of backwards compatibility for custom CSS by retaining a
+     * classname that was used in earlier implementations as a container for an individual event
      *
      * @return string The HTML.
      */
